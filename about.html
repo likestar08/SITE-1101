@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#091321">
+  <meta name="description" content="Play LIKESTAR: The Lost Galaxy, a pixel-art journey through Fidan Aliyeva's studies, interests, community work, and ambitions.">
+  <title>LIKESTAR: The Lost Galaxy | Fidan Aliyeva</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+  <script src="js/game-progress.js" defer></script>
+  <script src="js/lost-galaxy.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Fidan Aliyeva, home">
+        <span class="brand-mark" aria-hidden="true">FA</span>
+        <span class="brand-copy"><strong>Fidan Aliyeva</strong><small>COMPUTER SCIENCE · ADA</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span></span><span></span>
+      </button>
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="beyond-academics.html">Experience</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <a class="github-link" href="https://github.com/likestar08/SITE-1101" target="_blank" rel="noopener noreferrer" aria-label="Visit Fidan's GitHub repository (opens in a new tab)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.14.68-3.8-1.33-3.8-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 .72 2.08.51 2.59.39.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.56 0-1.23.44-2.24 1.16-3.03-.12-.29-.5-1.44.11-2.99 0 0 .95-.3 3.1 1.16a10.8 10.8 0 0 1 5.64 0c2.15-1.46 3.1-1.16 3.1-1.16.61 1.55.23 2.7.11 2.99.72.79 1.16 1.8 1.16 3.03 0 4.32-2.64 5.27-5.15 5.55.4.35.76 1.03.76 2.08v3.65c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="lost-galaxy-shell section-shell">
+    <section class="lg-intro" id="lg-intro" aria-labelledby="lg-title">
+      <div class="lg-intro-stars" aria-hidden="true"></div>
+      <div class="lg-intro-copy">
+        <p class="lg-kicker"><span class="lg-live-dot" aria-hidden="true"></span> A PERSONAL STORY, PLAYABLE</p>
+        <h1 id="lg-title">LIKESTAR<span>:</span><br><span class="lg-title-soft">The Lost Galaxy</span></h1>
+        <p class="lg-intro-lead">Six small worlds. One growing constellation.</p>
+        <p class="lg-intro-description">Travel through the places that shape my story: learning Computer Science at ADA, exploring technology, and showing up for my community. Find the scattered stars and piece together the journey.</p>
+        <div class="lg-intro-actions">
+          <button class="lg-button lg-button-primary" id="start-game" type="button">Start adventure <span aria-hidden="true">↗</span></button>
+          <button class="lg-button lg-button-info" id="view-profile-intro" type="button">Skip to info <span aria-hidden="true">▤</span></button>
+          <button class="lg-button lg-button-quiet" id="continue-game" type="button" hidden>Continue journey <span aria-hidden="true">→</span></button>
+        </div>
+        <p class="lg-action-note">Prefer reading? Skip the game and go straight to Fidan’s profile.</p>
+        <p class="lg-save-note" id="progress-status" role="status" aria-live="polite">Your discoveries save on this device.</p>
+        <a class="lg-portfolio-link" href="index.html"><span aria-hidden="true">←</span> Return to portfolio</a>
+      </div>
+      <div class="lg-intro-art" aria-hidden="true">
+        <div class="lg-orbit lg-orbit-one"></div>
+        <div class="lg-orbit lg-orbit-two"></div>
+        <div class="lg-planet lg-planet-large"></div>
+        <div class="lg-planet lg-planet-small"></div>
+        <span class="lg-art-star lg-art-star-one">✦</span>
+        <span class="lg-art-star lg-art-star-two">✧</span>
+        <span class="lg-art-star lg-art-star-three">✦</span>
+        <span class="lg-art-caption">ADA UNIVERSITY<br>FIRST-YEAR COMPUTER SCIENCE</span>
+      </div>
+      <div class="lg-intro-bottom">
+        <span>WASD / ARROWS <i>MOVE</i></span>
+        <span>SPACE <i>INTERACT</i></span>
+        <span>ENTER <i>CONTINUE</i></span>
+      </div>
+    </section>
+
+    <section class="lg-profile" id="profile-screen" aria-labelledby="profile-title" hidden>
+      <div class="lg-profile-heading">
+        <div>
+          <p class="lg-kicker"><span class="lg-live-dot" aria-hidden="true"></span> EXPLORER RECORD · ADA-01</p>
+          <h2 id="profile-title" tabindex="-1">About Fidan</h2>
+          <p>A real-world profile, not a fictional stat sheet.</p>
+        </div>
+        <button class="lg-button lg-button-quiet" id="close-profile" type="button">Return <span aria-hidden="true">↗</span></button>
+      </div>
+      <div class="lg-profile-grid">
+        <article class="lg-profile-card lg-profile-identity">
+          <span class="lg-profile-avatar" aria-hidden="true">FA</span>
+          <p class="lg-kicker">PLAYER ONE</p>
+          <h3>Fidan Aliyeva</h3>
+          <p>I’m a first-year Computer Science student at ADA University. I’m interested in technology and AI, and I keep learning through classes, projects, and experiences with people.</p>
+          <div class="lg-tag-list"><span>Curious learner</span><span>Community-minded</span><span>Marvel fan</span></div>
+        </article>
+        <article class="lg-profile-card">
+          <p class="lg-profile-index">01 / EDUCATION</p>
+          <h3>Computer Science at ADA</h3>
+          <p>I study Computer Science in ADA University’s School of IT and Engineering. University has given me room to meet people, try new things, and learn beyond the classroom. My portfolio describes my interests in technology and AI; it doesn’t claim one single reason for choosing this major.</p>
+        </article>
+        <article class="lg-profile-card">
+          <p class="lg-profile-index">02 / TECHNICAL SKILLS</p>
+          <h3>Skills practised through experience</h3>
+          <p>These are areas I have practised, not scored proficiency claims:</p>
+          <div class="lg-tag-list" aria-label="Skills practised">
+            <span>Logic gates</span><span>EV3 programming support</span><span>Video editing</span>
+            <span>Teaching support</span><span>Communication</span><span>Teamwork</span>
+            <span>Recruitment</span><span>Interviewing</span><span>Organization</span>
+            <span>Documentation</span><span>Public speaking</span><span>Student representation</span>
+            <span>Event coordination</span><span>Community engagement</span>
+          </div>
+          <p>Python and AI are subjects I’m exploring and learning about.</p>
+        </article>
+        <article class="lg-profile-card" id="profile-projects">
+          <p class="lg-profile-index">03 / PROJECTS</p>
+          <h3>Learning by making</h3>
+          <ul class="lg-profile-list">
+            <li><strong>Logic Gates:</strong> constructed and tested a NOT gate, then edited the project video.</li>
+            <li><strong>Hour of Code:</strong> introduced children to ADA University, explained the Square Algorithm, and edited the event video.</li>
+            <li><strong>LEGO Mindstorms EV3:</strong> assisted with programming and robot functionality, and helped film and edit the final video.</li>
+          </ul>
+        </article>
+        <article class="lg-profile-card" id="profile-experience">
+          <p class="lg-profile-index">04 / EXPERIENCE</p>
+          <h3>Helping a community work well</h3>
+          <ul class="lg-profile-list">
+            <li><strong>Student Success Community HR team:</strong> prepare MyADA recruitment announcements; review applications; organize, communicate about, and conduct interviews; monitor engagement and track staff and volunteer activities; coordinate responsibilities and workflows; document meeting decisions and action points; support community stands, promotional activities, and Orientation Day.</li>
+            <li><strong>EAPP Student Senator:</strong> work with the USG team, represent student perspectives, organize information sessions for new students and monthly feedback meetings, and help connect students with university representatives.</li>
+          </ul>
+        </article>
+        <article class="lg-profile-card">
+          <p class="lg-profile-index">05 / ACTIVITIES &amp; VOLUNTEERING</p>
+          <h3>Showing up for campus</h3>
+          <ul class="lg-profile-list">
+            <li>Participate in ADA Volunteers Movement university events and support event organization and coordination.</li>
+            <li>Help with campus tours, welcome visitors and guests, and provide directions and event assistance.</li>
+            <li>Practise communication, teamwork, responsibility, and interpersonal skills through these activities.</li>
+          </ul>
+        </article>
+        <article class="lg-profile-card" id="profile-achievements">
+          <p class="lg-profile-index">06 / ACHIEVEMENTS</p>
+          <h3>Milestones earned with others</h3>
+          <ul class="lg-profile-list">
+            <li>Elected EAPP Student Senator by fellow students in May 2026; began active service in September 2026.</li>
+            <li>Completed the ADA Volunteers Movement probation period and became one of seven active volunteers.</li>
+            <li>Recognized among the movement’s most active volunteers of the year and received a volunteer badge in 2026.</li>
+            <li>Continuing to grow through Computer Science studies, projects, volunteering, and student leadership.</li>
+          </ul>
+        </article>
+        <article class="lg-profile-card">
+          <p class="lg-profile-index">07 / INTERESTS &amp; AMBITIONS</p>
+          <h3>Stories, games &amp; new ideas</h3>
+          <p>I’m a Marvel fan, enjoy gaming, and like learning new languages. I’m interested in technology, Python, and Artificial Intelligence; my long-term ambition is to become an AI Engineer. I value meeting people, discovering interests, and learning through new experiences.</p>
+          <div class="lg-profile-links">
+            <a href="projects.html">Explore projects <span aria-hidden="true">↗</span></a>
+            <a href="beyond-academics.html">Explore experience <span aria-hidden="true">↗</span></a>
+            <a href="#profile-achievements">See achievements <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+      </div>
+      <p class="lg-profile-footnote">The game’s guides and galaxy are fictional framing. Personal details reflect Fidan’s portfolio and the interests she has shared.</p>
+    </section>
+
+    <section class="lg-game" id="game-screen" aria-label="LIKESTAR game" hidden>
+      <header class="lg-game-header">
+        <div class="lg-game-brand"><span class="lg-brand-star" aria-hidden="true">✦</span><div><strong>LIKESTAR</strong><small id="current-location-label">Knowledge Planet</small></div></div>
+        <div class="lg-progress-summary" aria-label="Journey progress">
+          <span><b id="star-count">0</b> / <span id="star-total">5</span> stars</span>
+          <span class="lg-xp-track" aria-hidden="true"><i id="xp-progress"></i></span>
+          <span><b id="xp-count">0</b> XP</span>
+          <span class="lg-level-badge">LV <b id="level-count">1</b></span>
+        </div>
+        <div class="lg-header-actions">
+          <button class="lg-mini-button" id="profile-button" type="button" aria-label="Open character file">Profile</button>
+          <button class="lg-mini-button" id="sound-button" type="button" aria-pressed="false" aria-label="Turn sound on">Sound off</button>
+          <button class="lg-mini-button" id="pause-button" type="button" aria-label="Pause game">Pause</button>
+        </div>
+      </header>
+
+      <div class="lg-game-layout">
+        <aside class="lg-sidebar" aria-label="Adventure status">
+          <section class="lg-side-panel lg-quest-panel" aria-labelledby="quest-panel-title">
+            <p class="lg-panel-kicker">CURRENT QUEST</p>
+            <h2 id="quest-panel-title">Find your first signal</h2>
+            <p id="quest-description">Meet your guide and discover the first star.</p>
+            <div class="lg-quest-progress"><span id="quest-progress-text">0 / 2 discoveries</span><i><b id="quest-progress-bar"></b></i></div>
+          </section>
+          <section class="lg-side-panel" aria-labelledby="map-title">
+            <div class="lg-panel-heading"><p class="lg-panel-kicker" id="map-title">GALAXY MAP</p><span id="map-count">01 / 06</span></div>
+            <nav class="lg-region-list" id="region-list" aria-label="Unlocked locations"></nav>
+          </section>
+          <section class="lg-side-panel" aria-labelledby="inventory-title">
+            <div class="lg-panel-heading"><p class="lg-panel-kicker" id="inventory-title">INVENTORY</p><span id="inventory-count">0</span></div>
+            <ul class="lg-inventory-list" id="inventory-list"><li class="lg-inventory-empty">No keepsakes yet.</li></ul>
+          </section>
+          <section class="lg-side-panel lg-side-quest-panel" aria-labelledby="side-quest-title">
+            <div class="lg-panel-heading"><p class="lg-panel-kicker" id="side-quest-title">SIDE QUEST LOG</p><span id="side-quest-count">0 / 6</span></div>
+            <ul class="lg-side-quest-list" id="side-quest-list"><li>Meet a local to discover optional missions.</li></ul>
+          </section>
+          <section class="lg-side-panel" aria-labelledby="achievement-title">
+            <div class="lg-panel-heading"><p class="lg-panel-kicker" id="achievement-title">ACHIEVEMENTS</p><span id="achievement-count">0 / 7</span></div>
+            <ul class="lg-achievement-list" id="achievement-list"></ul>
+          </section>
+        </aside>
+
+        <div class="lg-play-column">
+          <div class="lg-stage-wrap" id="stage-wrap">
+            <canvas id="galaxy-canvas" width="960" height="540" tabindex="0" aria-label="Pixel-art game world. Use WASD or arrow keys to explore."></canvas>
+            <div class="lg-stage-label"><span class="lg-live-dot" aria-hidden="true"></span><span id="scene-label">KNOWLEDGE PLANET · ADA</span></div>
+            <div class="lg-interaction-prompt" id="interaction-prompt" hidden><kbd>SPACE</kbd> <span id="interaction-text">Talk</span></div>
+            <section class="lg-dialogue" id="dialogue-panel" role="dialog" aria-modal="false" aria-labelledby="dialogue-speaker" aria-live="polite" hidden>
+              <canvas id="dialogue-portrait" width="112" height="112" aria-hidden="true"></canvas>
+              <div class="lg-dialogue-copy">
+                <p class="lg-dialogue-speaker" id="dialogue-speaker"></p>
+                <p class="lg-dialogue-text" id="dialogue-text" tabindex="-1"></p>
+                <div class="lg-dialogue-choices" id="dialogue-choices"></div>
+                <button class="lg-dialogue-next" id="dialogue-next" type="button">Continue <span aria-hidden="true">▸</span></button>
+              </div>
+            </section>
+            <section class="lg-overlay-panel" id="pause-panel" aria-labelledby="pause-title" hidden>
+              <div class="lg-overlay-card">
+                <p class="lg-kicker">PAUSED</p><h2 id="pause-title">Take a breath, explorer.</h2>
+                <button class="lg-button lg-button-primary" id="resume-button" type="button">Resume</button>
+                <button class="lg-button lg-button-quiet" id="restart-button" type="button">Restart journey</button>
+                <button class="lg-button lg-button-quiet" id="title-button" type="button">Return to title</button>
+              </div>
+            </section>
+            <div class="lg-toast" id="game-toast" role="status" aria-live="polite" hidden></div>
+          </div>
+          <div class="lg-game-bottom">
+            <p><kbd>WASD</kbd> / <kbd>↑↓←→</kbd> Move <span>·</span> <kbd>SPACE</kbd> Interact <span>·</span> <kbd>ENTER</kbd> Continue</p>
+            <button class="lg-text-button" id="return-title" type="button">Exit to title</button>
+          </div>
+          <div class="lg-touch-controls" aria-label="Touch controls">
+            <div class="lg-dpad">
+              <button type="button" data-move="up" aria-label="Move up">↑</button>
+              <button type="button" data-move="left" aria-label="Move left">←</button>
+              <button type="button" data-move="down" aria-label="Move down">↓</button>
+              <button type="button" data-move="right" aria-label="Move right">→</button>
+            </div>
+            <button class="lg-touch-action" id="touch-interact" type="button">Interact</button>
+            <button class="lg-touch-action" id="touch-continue" type="button">Continue</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Made with curiosity <span aria-hidden="true">✦</span> Fidan Aliyeva</p>
+      <a href="https://github.com/likestar08/SITE-1101" target="_blank" rel="noopener noreferrer">GitHub repository <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>
