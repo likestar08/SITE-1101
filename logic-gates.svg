@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="background" x1="100" y1="52" x2="1114" y2="694" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#14283C"/>
+      <stop offset="1" stop-color="#0A1726"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(-434 325 -201 -269 927 219)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#769DC6" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#769DC6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#B3C7D7" fill-opacity=".14"/>
+    </pattern>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1200v720H0z"/>
+  <path fill="url(#glow)" d="M0 0h1200v720H0z"/>
+  <path fill="url(#dots)" d="M0 0h1200v720H0z"/>
+  <rect x="120" y="112" width="960" height="496" rx="28" fill="#112437" stroke="#9AB5C6" stroke-opacity=".3" stroke-width="2"/>
+  <text x="174" y="178" fill="#A9C6D2" font-family="Manrope, sans-serif" font-size="17" font-weight="700" letter-spacing="3">DIGITAL LOGIC · TEAM 29</text>
+  <path d="M195 354h222" stroke="#D8C88F" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="196" cy="354" r="13" fill="#D8C88F"/>
+  <text x="196" y="316" fill="#E4EAE7" font-family="Manrope, sans-serif" font-size="22" font-weight="600" text-anchor="middle">INPUT</text>
+  <path d="M417 281v146l185-73-185-73Z" fill="#26465A" stroke="#9DBBC3" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="624" cy="354" r="22" fill="#13283A" stroke="#9DBBC3" stroke-width="4"/>
+  <text x="493" y="363" fill="#E4EAE7" font-family="Manrope, sans-serif" font-size="24" font-weight="700" text-anchor="middle">NOT</text>
+  <path d="M646 354h268" stroke="#8FC7C0" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="914" cy="354" r="13" fill="#8FC7C0"/>
+  <text x="913" y="316" fill="#E4EAE7" font-family="Manrope, sans-serif" font-size="22" font-weight="600" text-anchor="middle">OUTPUT</text>
+  <path d="M238 464h663" stroke="#7894A7" stroke-opacity=".36" stroke-width="2"/>
+  <rect x="238" y="498" width="220" height="58" rx="14" fill="#1C3448"/>
+  <rect x="490" y="498" width="220" height="58" rx="14" fill="#1C3448"/>
+  <rect x="742" y="498" width="158" height="58" rx="14" fill="#243F4F"/>
+  <text x="348" y="535" fill="#C5D3D7" font-family="Manrope, sans-serif" font-size="18" font-weight="600" text-anchor="middle">CONSTRUCT</text>
+  <text x="600" y="535" fill="#C5D3D7" font-family="Manrope, sans-serif" font-size="18" font-weight="600" text-anchor="middle">TEST</text>
+  <text x="821" y="535" fill="#D8C88F" font-family="Manrope, sans-serif" font-size="18" font-weight="600" text-anchor="middle">INVERT</text>
+  <path d="M458 527h32m220 0h32" stroke="#8FC7C0" stroke-width="3" stroke-linecap="round"/>
+  <path d="m480 518 10 9-10 9m20-18 10 9-10 9m230-18 10 9-10 9" stroke="#8FC7C0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1007" cy="216" r="8" fill="#D8C88F"/>
+  <circle cx="1038" cy="248" r="4" fill="#8FC7C0"/>
+  <circle cx="972" cy="258" r="4" fill="#8FC7C0"/>
+</svg>

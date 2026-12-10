@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" fill="none">
+  <defs>
+    <linearGradient id="red" x1="61" y1="111" x2="139" y2="188" gradientUnits="userSpaceOnUse"><stop stop-color="#ff796e"/><stop offset="1" stop-color="#bd3047"/></linearGradient>
+    <linearGradient id="gold" x1="76" y1="26" x2="129" y2="112" gradientUnits="userSpaceOnUse"><stop stop-color="#ffe9a3"/><stop offset="1" stop-color="#d89a43"/></linearGradient>
+    <radialGradient id="core" cx="0" cy="0" r="1" gradientTransform="matrix(0 13 -13 0 100 149)" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset=".38" stop-color="#a9f5ff"/><stop offset="1" stop-color="#37bce9"/></radialGradient>
+  </defs>
+  <style>
+    .sprite-bob{transform-box:fill-box;transform-origin:center bottom;animation:bob 2.8s ease-in-out infinite}
+    .sprite-blink{opacity:0;animation:blink 5.4s linear infinite}
+    @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+    @keyframes blink{0%,44%,48%,100%{opacity:0}45%,47%{opacity:1}}
+    @media(prefers-reduced-motion:reduce){.sprite-bob,.sprite-blink{animation:none}}
+  </style>
+  <ellipse cx="101" cy="224" rx="43" ry="7" fill="#030712" fill-opacity=".52"/>
+  <g class="sprite-bob">
+    <path d="M66 79 48 109l9 23 22-18-13-35ZM134 79l18 30-9 23-22-18 13-35Z" fill="#bd3047" stroke="#812940" stroke-width="3" stroke-linejoin="round"/>
+    <path d="m75 181-5 30c-1 8 4 13 12 13h12l7-43H75ZM125 181l5 30c1 8-4 13-12 13h-12l-7-43h31Z" fill="#c5424d" stroke="#812940" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M80 208h14l2 10H75c-6 0-9-5-7-10l4-7 8 7ZM120 208h-14l-2 10h21c6 0 9-5 7-10l-4-7-8 7Z" fill="#f3c665" stroke="#a56e32" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M68 111c0-8 7-14 15-14h34c8 0 15 6 15 14l-6 72H74l-6-72Z" fill="url(#red)" stroke="#812940" stroke-width="3"/>
+    <path d="M73 109 59 119l-9 29c-2 7 3 12 10 12l18-27-5-24ZM127 109l14 10 9 29c2 7-3 12-10 12l-18-27 5-24Z" fill="url(#red)" stroke="#812940" stroke-width="3" stroke-linejoin="round"/>
+    <path d="m61 152 14 4-2 9c-1 5-7 7-11 4l-6-4 5-13ZM139 152l-14 4 2 9c1 5 7 7 11 4l6-4-5-13Z" fill="#f3c665" stroke="#a56e32" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M77 186h17v18H76l1-18ZM106 186h17l1 18h-18v-18Z" fill="#e25154" stroke="#812940" stroke-width="2.5"/>
+    <path d="M77 116h46l-6 13H83l-6-13Z" fill="#ffd46e" stroke="#a56e32" stroke-width="2"/>
+    <path d="M75 41c0-19 11-29 25-29s25 10 25 29v34c0 20-11 33-25 33S75 95 75 75V41Z" fill="#f2c8b7" stroke="#9e6865" stroke-width="3"/>
+    <path d="M68 45c0-27 13-39 32-39s32 12 32 39v9h-9l-7-13-16 7-18-7-6 13h-8v-9Z" fill="url(#gold)" stroke="#a56e32" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M68 42 57 51l4 15 12-4V42ZM132 42l11 9-4 15-12-4V42Z" fill="#e7b454" stroke="#a56e32" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M81 68c4-5 10-5 14 0M105 68c4-5 10-5 14 0" stroke="#48313b" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="89" cy="76" rx="5.5" ry="7" fill="#fff"/><ellipse cx="111" cy="76" rx="5.5" ry="7" fill="#fff"/>
+    <circle cx="90" cy="77" r="3.3" fill="#334f81"/><circle cx="112" cy="77" r="3.3" fill="#334f81"/>
+    <circle cx="91" cy="76" r="1.2" fill="#fff"/><circle cx="113" cy="76" r="1.2" fill="#fff"/>
+    <path d="M94 91c4 3 8 3 12 0" stroke="#a95e61" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M84 60c4-3 9-3 13-1M103 59c4-2 9-2 13 1" stroke="#63444a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M89 133h22l7 16-18 20-18-20 7-16Z" fill="#f3c665" stroke="#a56e32" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="100" cy="149" r="10" fill="url(#core)" stroke="#fff1b7" stroke-width="2"/>
+    <path d="m70 119-8 24M130 119l8 24" stroke="#ffd879" stroke-opacity=".8" stroke-width="3" stroke-linecap="round"/>
+    <path class="sprite-blink" d="M83 76c4 5 9 5 13 0M105 76c4 5 9 5 13 0" stroke="#9e6865" stroke-width="4" stroke-linecap="round"/>
+    <path d="M74 38c4-13 13-20 26-20 12 0 22 7 26 20" stroke="#fff0bd" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

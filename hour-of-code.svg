@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="background" x1="86" y1="60" x2="1090" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#13283A"/>
+      <stop offset="1" stop-color="#0B1725"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(444 212 -164 343 915 172)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6EA8AE" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#6EA8AE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#A8C6C9" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1200v720H0z"/>
+  <path fill="url(#glow)" d="M0 0h1200v720H0z"/>
+  <path fill="url(#grid)" d="M0 0h1200v720H0z"/>
+  <circle cx="1052" cy="112" r="3" fill="#D9C791"/>
+  <circle cx="1110" cy="218" r="2" fill="#8DC9C9"/>
+  <circle cx="775" cy="94" r="2" fill="#D9C791"/>
+  <rect x="116" y="119" width="428" height="478" rx="26" fill="#172D40" stroke="#8DB9BD" stroke-opacity=".35" stroke-width="2"/>
+  <rect x="151" y="157" width="358" height="330" rx="16" fill="#0C1926" stroke="#B6C7BB" stroke-opacity=".2"/>
+  <path d="M179 196h118" stroke="#D8C88F" stroke-width="8" stroke-linecap="round"/>
+  <path d="M179 226h191" stroke="#B3C5C6" stroke-opacity=".48" stroke-width="6" stroke-linecap="round"/>
+  <rect x="184" y="270" width="92" height="92" rx="8" fill="#244B5A"/>
+  <rect x="290" y="270" width="92" height="92" rx="8" fill="#507E79"/>
+  <rect x="396" y="270" width="78" height="92" rx="8" fill="#D2BD7F"/>
+  <path d="M184 385h290" stroke="#B3C5C6" stroke-opacity=".18" stroke-width="2"/>
+  <circle cx="191" cy="420" r="7" fill="#D8C88F"/>
+  <path d="M211 420h166" stroke="#B3C5C6" stroke-opacity=".48" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="191" cy="451" r="7" fill="#8DC9C9"/>
+  <path d="M211 451h114" stroke="#B3C5C6" stroke-opacity=".34" stroke-width="6" stroke-linecap="round"/>
+  <rect x="170" y="518" width="122" height="42" rx="21" fill="#243D4A"/>
+  <text x="231" y="545" fill="#D9E3DF" font-family="Manrope, sans-serif" font-size="16" font-weight="600" text-anchor="middle">LEARN</text>
+  <path d="M338 541h123" stroke="#638D8B" stroke-width="3" stroke-linecap="round"/>
+  <path d="m448 528 14 13-14 13" stroke="#D8C88F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="619" y="166" width="472" height="378" rx="28" fill="#152B3D" stroke="#9BBDBD" stroke-opacity=".28" stroke-width="2"/>
+  <text x="673" y="231" fill="#9FC4C2" font-family="Manrope, sans-serif" font-size="17" font-weight="700" letter-spacing="3">SQUARE ALGORITHM</text>
+  <text x="673" y="316" fill="#EEF1E9" font-family="Manrope, sans-serif" font-size="54" font-weight="700">n × n</text>
+  <path d="M675 353h360" stroke="#78999B" stroke-opacity=".45" stroke-width="2"/>
+  <g fill="#D9C791">
+    <rect x="675" y="398" width="72" height="72" rx="12"/>
+    <rect x="770" y="398" width="72" height="72" rx="12" fill-opacity=".72"/>
+    <rect x="865" y="398" width="72" height="72" rx="12" fill-opacity=".48"/>
+  </g>
+  <path d="M958 434h65" stroke="#8DC9C9" stroke-width="3" stroke-linecap="round"/>
+  <path d="m1011 421 14 13-14 13" stroke="#8DC9C9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="675" y="510" fill="#AEBFC0" font-family="Manrope, sans-serif" font-size="17">One idea, explained one step at a time.</text>
+  <circle cx="1003" cy="590" r="43" fill="#254A54"/>
+  <circle cx="1003" cy="590" r="18" fill="#D9C791"/>
+  <circle cx="1003" cy="590" r="7" fill="#0D1B28"/>
+</svg>
